@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "ruta-macondo-santa-marta-aracataca",
+    "title": "Ruta Macondo: de Santa Marta a Aracataca tras las huellas de Cien años de soledad",
+    "category": "Ruta Macondo",
+    "dateLabel": "Crónica destacada · Magdalena",
+    "location": "Santa Marta · Ciénaga · Zona Bananera · Aracataca",
+    "readTime": "5 min de lectura",
+    "coverImage": "/media/macondo/estacion-tren-aracataca.jpg",
+    "coverAlt": "Estación del Ferrocarril de Aracataca junto a las vías del tren",
+    "excerpt": "Un recorrido terrestre y cultural por las estaciones reales del universo garciamarquiano: manglares en Ciénaga, casonas de Prado Sevilla y la memoria viva de Aracataca.",
+    "featuredPackageHref": "/ruta-macondo",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
+    "highlights": [
+      "Estación del Ferrocarril y cruce férreo de Aracataca",
+      "Casa Museo Gabriel García Márquez y Casa del Telegrafista",
+      "Prado Sevilla, cultivos de banano y emblema histórico UFC",
+      "Travesía en canoa por manglares y arquitectura de Ciénaga"
+    ],
+    "sections": [
+      {
+        "heading": "El camino que une al mar con las letras",
+        "body": "Salir de Santa Marta hacia el sur del Magdalena es cambiar el azul abierto de la bahía por carreteras bordeadas de flamboyanes y plantaciones de banano. En pocas horas, el paisaje explica por sí solo el tono cálido, exuberante y nostálgico de Cien años de soledad."
+      },
+      {
+        "heading": "Ciénaga y la Zona Bananera: memoria viva en pie",
+        "body": "Antes de llegar a Aracataca, Ciénaga revela sus portales republicanos y la calma de sus manglares navegados en canoa. Más adelante, en Prado Sevilla (Zona Bananera), las casonas de madera pintadas de amarillo y blanco, los prados amplios y la ceiba centenaria conservan el testimonio tangible de la era bananera."
+      },
+      {
+        "heading": "Aracataca, donde Macondo tiene dirección exacta",
+        "body": "Cruzar la vía férrea frente a la estación es entrar en Aracataca. Allí nuestros viajeros recorren la Casa Museo Gabriel García Márquez, leen fragmentos en sus paredes entre pisos de baldosas azules, escuchan anécdotas en la Casa del Telegrafista y comparten con pintores y artesanos que mantienen vivas las mariposas amarillas."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/media/macondo/canoa-manglar-horizontal.jpg",
+        "alt": "Canoa navegando por el manglar en el Caribe",
+        "caption": "Travesía tranquila por los canales de manglar"
+      },
+      {
+        "src": "/media/macondo/casa-amarilla-sevilla.jpg",
+        "alt": "Casa histórica amarilla en Prado Sevilla",
+        "caption": "Casonas históricas de Prado Sevilla, Zona Bananera"
+      },
+      {
+        "src": "/media/macondo/casa-museo-lectura.jpg",
+        "alt": "Interior de la Casa Museo Gabriel García Márquez",
+        "caption": "Sala de lectura y mariposas amarillas en Aracataca"
+      },
+      {
+        "src": "/media/macondo/retrato-gabo-mariposas.jpg",
+        "alt": "Óleo de Gabriel García Márquez con mariposas amarillas",
+        "caption": "Arte local inspirado en Gabriel García Márquez"
+      }
+    ]
+  },
+  {
+    "slug": "puerto-carreno-orinoco-vichada",
+    "title": "Puerto Carreño, Vichada: atardeceres de fuego sobre el Orinoco",
+    "category": "Llanos y Orinoco",
+    "dateLabel": "Bitácora de expedición · Vichada",
+    "location": "Puerto Carreño, Vichada, Colombia",
+    "readTime": "4 min de lectura",
+    "coverImage": "/media/blog/puerto-carreno-atardecer.jpg",
+    "coverAlt": "Atardecer naranja intenso reflejado sobre las rocas y aguas del río Orinoco",
+    "excerpt": "Lanchas en el puerto fluvial, guacamayas sobre el horizonte llanero, miradores de piedra ancestral y gastronomía tradicional frente al encuentro de los grandes ríos.",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
+    "highlights": [
+      "Atardeceres dorados sobre las lajas del río Orinoco",
+      "Avistamiento de guacamayas y paisajes del Escudo Guayanés",
+      "Puerto fluvial de Puerto Carreño y navegación en lanchas",
+      "Gastronomía llanera y cultura del arpa al pie del río"
+    ],
+    "sections": [
+      {
+        "heading": "Donde los grandes ríos se encuentran",
+        "body": "Más allá del Caribe, Maya Travels también acompaña expediciones hacia la frontera oriental de Colombia. En Puerto Carreño, capital del Vichada, el horizonte se ensancha sobre las aguas del Orinoco y el Meta, rodeado de afloramientos rocosos milenarios."
+      },
+      {
+        "heading": "Fauna, sabana y sabor llanero",
+        "body": "Cada jornada mezcla recorridos fluviales en lancha desde el muelle local, ascensos a cerros con vista panorámica sobre la selva de galería, encuentros con guacamayas rojas al caer la tarde y mesas compartidas con música de arpa y asado tradicional."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/media/blog/puerto-carreno-letrero.jpg",
+        "alt": "Letrero colorido de Puerto Carreño rodeado de árboles",
+        "caption": "Bienvenida en el corazón de Puerto Carreño"
+      },
+      {
+        "src": "/media/blog/puerto-carreno-guacamaya.jpg",
+        "alt": "Guacamaya roja posada al atardecer frente al río Orinoco",
+        "caption": "Guacamaya frente al cielo dorado del Orinoco"
+      },
+      {
+        "src": "/media/blog/puerto-carreno-lanchas.jpg",
+        "alt": "Lanchas de madera atracadas en el puerto de Puerto Carreño",
+        "caption": "Puerto fluvial hacia los raudales y ríos del Vichada"
+      },
+      {
+        "src": "/media/blog/puerto-carreno-gastronomia.jpg",
+        "alt": "Viajera disfrutando gastronomía llanera junto al río y monumento del arpa",
+        "caption": "Sabores llaneros frente al río"
+      }
+    ]
+  },
+  {
+    "slug": "manglares-y-cienagas-del-magdalena",
+    "title": "Silencio de remos: navegación entre manglares y ciénagas del Caribe",
+    "category": "Caribe Natural",
+    "dateLabel": "Bitácora natural · Magdalena",
+    "location": "Ciénaga y corredor de manglares, Magdalena",
+    "readTime": "3 min de lectura",
+    "coverImage": "/media/macondo/canoa-manglar-vertical.jpg",
+    "coverAlt": "Canoa avanzando por un túnel natural de manglares en el Magdalena",
+    "excerpt": "Una pausa sobre el agua tranquila: bosques de mangle que forman bóvedas verdes antes de abrirse al horizonte luminoso de la ciénaga.",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
+    "highlights": [
+      "Navegación en canoa tradicional por túneles de manglar",
+      "Observación pausada de aves y ecosistemas estuarinos",
+      "Conexión directa con el itinerario de la Ruta Macondo"
+    ],
+    "sections": [
+      {
+        "heading": "Entrar en la bóveda verde",
+        "body": "El ruido de la carretera desaparece en cuanto la canoa entra entre las raíces del mangle. Durante varios minutos el único sonido es el golpe suave del remo sobre el agua oscura y el viento cruzando las copas."
+      },
+      {
+        "heading": "El espejo de agua al final del túnel",
+        "body": "De pronto, la vegetación se abre de par en par hacia el cielo y la laguna. Es uno de los contrastes favoritos de quienes viajan con Maya Travels entre Santa Marta, Ciénaga y Aracataca."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/media/macondo/canoa-manglar-horizontal.jpg",
+        "alt": "Salida del túnel de manglar hacia el espejo de agua",
+        "caption": "Apertura del canal hacia la ciénaga abierta"
+      },
+      {
+        "src": "/media/macondo/puente-ferreo.jpg",
+        "alt": "Puente férreo sobre el río rodeado de vegetación",
+        "caption": "Antiguo puente férreo sobre las aguas del corredor"
+      }
+    ]
+  }
+]

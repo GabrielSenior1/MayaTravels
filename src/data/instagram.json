@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ig-reel-manglar",
+    "title": "En canoa por los manglares",
+    "location": "Ciénaga · Magdalena",
+    "dateLabel": "Ruta Macondo",
+    "caption": "Avanzando en silencio por el túnel de mangle rumbo al espejo de agua. Naturaleza viva en nuestro recorrido por el Caribe.",
+    "type": "reel",
+    "mediaUrl": "/media/reels/reel-manglar.mp4",
+    "posterUrl": "/media/reels/reel-manglar.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  },
+  {
+    "id": "ig-reel-estacion",
+    "title": "Estación del Tren de Aracataca",
+    "location": "Aracataca · Macondo",
+    "dateLabel": "Ruta Macondo",
+    "caption": "Llegada a la icónica estación amarilla y turquesa donde comienzan las historias de Macondo.",
+    "type": "reel",
+    "mediaUrl": "/media/reels/reel-aracataca-estacion.mp4",
+    "posterUrl": "/media/reels/reel-aracataca-estacion.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  },
+  {
+    "id": "ig-reel-telegrafista",
+    "title": "Casa del Telegrafista",
+    "location": "Aracataca · Magdalena",
+    "dateLabel": "Memoria Histórica",
+    "caption": "Recorrido guiado por la antigua Administración Postal donde el padre de Gabo enviaba telegramas.",
+    "type": "reel",
+    "mediaUrl": "/media/reels/reel-telegrafista.mp4",
+    "posterUrl": "/media/reels/reel-telegrafista.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  },
+  {
+    "id": "ig-reel-gabo",
+    "title": "Gabo frente a su máquina de escribir",
+    "location": "Aracataca · Magdalena",
+    "dateLabel": "Homenaje Literario",
+    "caption": "Escultura de Gabriel García Márquez rodeada de mariposas amarillas y lectores viajeros.",
+    "type": "reel",
+    "mediaUrl": "/media/reels/reel-gabo-estatua.mp4",
+    "posterUrl": "/media/reels/reel-gabo-estatua.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  },
+  {
+    "id": "ig-reel-ceiba",
+    "title": "Ceiba centenaria de Prado Sevilla",
+    "location": "Zona Bananera · Magdalena",
+    "dateLabel": "Zona Bananera",
+    "caption": "Raíces aéreas gigantes en el corazón histórico de Prado Sevilla durante nuestra ruta.",
+    "type": "reel",
+    "mediaUrl": "/media/reels/reel-ceiba-sevilla.mp4",
+    "posterUrl": "/media/reels/reel-ceiba-sevilla.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  },
+  {
+    "id": "ig-photo-orinoco",
+    "title": "Atardecer en el Orinoco",
+    "location": "Puerto Carreño · Vichada",
+    "dateLabel": "Bitácora de Viaje",
+    "caption": "Cielos encendidos sobre las rocas milenarias del Orinoco. Más allá del Caribe, seguimos explorando Colombia.",
+    "type": "photo",
+    "mediaUrl": "/media/blog/puerto-carreno-atardecer.jpg",
+    "posterUrl": "/media/blog/puerto-carreno-atardecer.jpg",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+  }
+]

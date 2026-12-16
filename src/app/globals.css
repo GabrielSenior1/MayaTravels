@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+:root {
+  /* Logo-anchored color palette */
+  --sand-paper: #faf4ea;
+  --sand-warm: #f2e2c7;
+  --sand-logo: #d7b689;
+  --sand-border: #dec6a0;
+
+  --cobalt-deep: #072f5f;
+  --cobalt-brand: #0b4d94;
+  --cobalt-hover: #083c75;
+  --sea-turquoise: #1178ad;
+
+  --gold-brand: #c68b2c;
+  --gold-bright: #dfac4a;
+  --gold-text: #7d500a;
+
+  --ink: #0f223a;
+  --ink-muted: #3d526b;
+  --paper-white: #fffdf9;
+}
+
+@theme inline {
+  --font-display: "Vollkorn", Georgia, serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--sand-paper);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--sand-paper);
+  color: var(--ink);
+  font-family: "Figtree", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Browser surfaces themed from palette */
+::selection {
+  background-color: var(--gold-bright);
+  color: var(--cobalt-deep);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sand-warm);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cobalt-brand);
+  border-radius: 999px;
+  border: 2px solid var(--sand-warm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cobalt-deep);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--gold-brand);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: "Vollkorn", Georgia, serif;
+}
+
+.font-mono-data {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle paper grain overlay for chronicle warmth without visual noise */
+.sand-surface {
+  background-color: var(--sand-paper);
+}
+
+.sand-warm-surface {
+  background-color: var(--sand-warm);
+}
+
+.cobalt-surface {
+  background-color: var(--cobalt-deep);
+  color: var(--sand-paper);
+}
+
+/* Editorial underline link treatment */
+.editorial-link {
+  text-decoration: underline;
+  text-decoration-color: var(--gold-brand);
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1.5px;
+  transition: text-decoration-color 180ms ease-out, color 180ms ease-out;
+}
+
+.editorial-link:hover {
+  text-decoration-color: var(--cobalt-brand);
+  color: var(--cobalt-brand);
+}
+
+@keyframes gentleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-reveal {
+  animation: gentleReveal 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-reveal {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

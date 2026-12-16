@@ -1,0 +1,102 @@
+import Link from "next/link";
+import { Instagram, Mail, MapPin, ShieldCheck } from "lucide-react";
+import { AGENCY, buildMailtoHref } from "@/data/agency";
+import { WhatsAppCTA } from "./WhatsAppCTA";
+
+export function Footer() {
+  return (
+    <footer className="bg-[#072F5F] text-[#FAF4EA] border-t border-[#C68B2C]/40">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[#FAF4EA]/15">
+          <div className="md:col-span-5 space-y-4">
+            <div className="flex items-center gap-3.5">
+              <img
+                src="/images/logo-emblem.jpg"
+                alt="Maya Travels S.A.S. Agencia de Viajes"
+                className="h-14 w-auto rounded-lg border border-[#DFAC4A]/40"
+              />
+            </div>
+            <p className="text-[#FAF4EA]/85 text-[15px] leading-relaxed max-w-md">
+              Agencia de viajes formalmente constituida en Santa Marta. Diseñamos experiencias culturales y de naturaleza por el Caribe y Colombia con memoria viva en cada ruta.
+            </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono-data text-[#DFAC4A]">
+              <span className="inline-flex items-center gap-1.5">
+                <ShieldCheck className="w-3.5 h-3.5" aria-hidden="true" />
+                NIT {AGENCY.nit}
+              </span>
+              <span>RNT {AGENCY.rnt}</span>
+            </div>
+          </div>
+
+          <div className="md:col-span-3 space-y-3">
+            <h3 className="font-display text-lg font-semibold text-[#DFAC4A]">
+              Explorar
+            </h3>
+            <ul className="space-y-2.5 text-[15px]">
+              <li>
+                <Link href="/" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
+                  Inicio · La Agencia
+                </Link>
+              </li>
+              <li>
+                <Link href="/ruta-macondo" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
+                  Paquete Ruta Macondo
+                </Link>
+              </li>
+              <li>
+                <Link href="/bitacora" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
+                  Bitácora de Viajes
+                </Link>
+              </li>
+              <li>
+                <Link href="/bitacora/puerto-carreno-orinoco-vichada" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
+                  Crónica Puerto Carreño
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-4 space-y-4">
+            <h3 className="font-display text-lg font-semibold text-[#DFAC4A]">
+              Contacto directo
+            </h3>
+            <ul className="space-y-3 text-[15px] text-[#FAF4EA]/85">
+              <li className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-[#DFAC4A] shrink-0 mt-1" aria-hidden="true" />
+                <span>{AGENCY.city}</span>
+              </li>
+              <li>
+                <a
+                  href={buildMailtoHref("Consulta desde la web — Maya Travels", AGENCY.defaultWhatsappMessage)}
+                  className="inline-flex items-center gap-2.5 hover:text-[#DFAC4A] transition-colors"
+                >
+                  <Mail className="w-4 h-4 text-[#DFAC4A] shrink-0" aria-hidden="true" />
+                  <span>{AGENCY.email}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={AGENCY.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 hover:text-[#DFAC4A] transition-colors"
+                >
+                  <Instagram className="w-4 h-4 text-[#DFAC4A] shrink-0" aria-hidden="true" />
+                  <span>Instagram {AGENCY.instagramHandle}</span>
+                </a>
+              </li>
+            </ul>
+            <div className="pt-1">
+              <WhatsAppCTA label="Hablar con un asesor" variant="gold" />
+            </div>
+          </div>
+        </div>
+
+        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#FAF4EA]/65">
+          <p>© {new Date().getFullYear()} {AGENCY.name} · Todos los derechos reservados.</p>
+          <p>Registro Nacional de Turismo {AGENCY.rnt} · Colombia</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

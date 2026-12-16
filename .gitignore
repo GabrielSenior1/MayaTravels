@@ -1,0 +1,22 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+dist/
+
+# Raw unoptimized source media folder (curated assets live in public/media)
+OneDrive_2026-12-16/
+logo.jpeg
+
+# Env & OS
+.env*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
+
+# Impeccable runtime artifacts
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
