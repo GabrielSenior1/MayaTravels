@@ -11,6 +11,7 @@ import { MacondoRouteExplorer } from "@/components/MacondoRouteExplorer";
 import { PhotoLightbox } from "@/components/PhotoLightbox";
 import { ReelViewer, type InstagramItem } from "@/components/ReelViewer";
 import { WhatsAppCTA } from "@/components/WhatsAppCTA";
+import { MacondoAudioPlayer } from "@/components/MacondoAudioPlayer";
 
 export const metadata: Metadata = {
   title: "Ruta Macondo · Santa Marta, Ciénaga, Zona Bananera y Aracataca",
@@ -91,6 +92,7 @@ export default function RutaMacondoPage() {
 
   return (
     <>
+      <MacondoAudioPlayer />
       {/* 1. Hero Caribe & Ferroviario sobre azul profundo del logo */}
       <section className="bg-[#072F5F] text-[#FAF4EA] border-b border-[#C68B2C]/40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
