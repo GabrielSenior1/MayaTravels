@@ -7,6 +7,7 @@ dist/
 # Raw unoptimized source media folder (curated assets live in public/media)
 OneDrive_2026-12-16/
 logo.jpeg
+bg-remover-*
 
 # Env & OS
 .env*

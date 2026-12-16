@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Compass } from "lucide-react";
-import { AGENCY } from "@/data/agency";
 import { WhatsAppCTA } from "./WhatsAppCTA";
 
 const NAV_LINKS = [
@@ -19,25 +18,17 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 bg-[#FAF4EA]/95 backdrop-blur-sm border-b border-[#DEC6A0]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between gap-4">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         <Link
           href="/"
-          className="flex items-center gap-3 min-h-[44px] py-1 group"
+          className="flex items-center gap-3 min-h-[44px] py-1 group shrink-0"
           aria-label="Maya Travels S.A.S. — Ir al inicio"
         >
           <img
-            src="/images/logo-mark.jpg"
-            alt="Emblema de Maya Travels S.A.S."
-            className="h-11 w-14 object-cover rounded-lg border border-[#DEC6A0] shadow-xs"
+            src="/images/logo-navbar.png"
+            alt="Maya Travels S.A.S. Agencia de Viajes"
+            className="h-12 sm:h-14 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
           />
-          <div className="flex flex-col leading-tight">
-            <span className="font-display text-lg font-bold tracking-tight text-[#072F5F] group-hover:text-[#0B4D94] transition-colors">
-              {AGENCY.shortName}
-            </span>
-            <span className="font-mono-data text-[11px] text-[#7D500A]">
-              RNT {AGENCY.rnt} · Santa Marta
-            </span>
-          </div>
         </Link>
 
         {/* Desktop navigation */}

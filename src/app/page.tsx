@@ -160,11 +160,11 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-18">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
             <div className="md:col-span-5">
-              <div className="rounded-2xl overflow-hidden border border-[#DEC6A0] bg-[#D7B689] p-4 shadow-sm">
+              <div className="rounded-2xl overflow-hidden border border-[#DEC6A0] bg-[#FAF4EA] p-6 shadow-sm">
                 <img
-                  src="/images/logo-emblem.jpg"
-                  alt="Emblema oficial de Maya Travels S.A.S. Agencia de Viajes"
-                  className="w-full h-auto rounded-xl"
+                  src="/images/logo-full.png"
+                  alt="Logo oficial de Maya Travels S.A.S. Agencia de Viajes — NIT 902107722, RNT 3017352"
+                  className="w-full h-auto object-contain"
                 />
               </div>
             </div>

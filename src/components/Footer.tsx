@@ -9,11 +9,11 @@ export function Footer() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[#FAF4EA]/15">
           <div className="md:col-span-5 space-y-4">
-            <div className="flex items-center gap-3.5">
+            <div className="inline-block rounded-xl bg-[#FAF4EA] px-4 py-3 border border-[#DFAC4A]/50">
               <img
-                src="/images/logo-emblem.jpg"
+                src="/images/logo-navbar.png"
                 alt="Maya Travels S.A.S. Agencia de Viajes"
-                className="h-14 w-auto rounded-lg border border-[#DFAC4A]/40"
+                className="h-16 w-auto object-contain"
               />
             </div>
             <p className="text-[#FAF4EA]/85 text-[15px] leading-relaxed max-w-md">
