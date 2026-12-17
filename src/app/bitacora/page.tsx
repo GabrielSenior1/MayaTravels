@@ -53,15 +53,7 @@ export default function BitacoraPage() {
                 En ruta desde {AGENCY.instagramHandle}
               </h2>
               <p className="text-[#3D526B] max-w-[58ch]">
-                Videos cortos y postales publicados en nuestro perfil de Instagram. Para sumar nuevos viajes desde GitHub basta agregar una entrada en{" "}
-                <code className="font-mono-data text-xs bg-[#FAF4EA] px-1.5 py-0.5 rounded border border-[#DEC6A0]">
-                  src/data/trips.json
-                </code>{" "}
-                o{" "}
-                <code className="font-mono-data text-xs bg-[#FAF4EA] px-1.5 py-0.5 rounded border border-[#DEC6A0]">
-                  src/data/instagram.json
-                </code>
-                .
+                Videos cortos y momentos reales de nuestros recorridos publicados en nuestro perfil de Instagram.
               </p>
             </div>
 

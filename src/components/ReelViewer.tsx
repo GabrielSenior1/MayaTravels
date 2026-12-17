@@ -127,7 +127,7 @@ export function ReelViewer({ items }: { items: InstagramItem[] }) {
                   <span>Ver perfil @mayatravels4</span>
                 </a>
                 <p className="text-xs text-[#3D526B] leading-snug">
-                  Publicado en la bitácora estática de Maya Travels y sincronizado con nuestras salidas reales.
+                  Publicado en la bitácora de viaje de Maya Travels.
                 </p>
               </div>
             </div>
