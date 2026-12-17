@@ -17,7 +17,7 @@ export function Footer() {
               />
             </div>
             <p className="text-[#FAF4EA]/85 text-[15px] leading-relaxed max-w-md">
-              Agencia de viajes formalmente constituida en Santa Marta. Diseñamos experiencias culturales y de naturaleza por el Caribe y Colombia con memoria viva en cada ruta.
+              Agencia de viajes formalmente constituida en Santa Marta. Diseñamos recorridos culturales por el Caribe colombiano y atendemos toda cotización y reserva directamente por WhatsApp.
             </p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono-data text-[#DFAC4A]">
               <span className="inline-flex items-center gap-1.5">
@@ -40,7 +40,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/ruta-macondo" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
-                  Paquete Ruta Macondo
+                  Ruta Macondo
                 </Link>
               </li>
               <li>
@@ -49,8 +49,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/bitacora/puerto-carreno-orinoco-vichada" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
-                  Crónica Puerto Carreño
+                <Link href="/bitacora/zona-bananera-prado-sevilla-guacamayal" className="text-[#FAF4EA]/85 hover:text-[#DFAC4A] transition-colors">
+                  Prado Sevilla y Guacamayal
                 </Link>
               </li>
             </ul>
@@ -87,7 +87,7 @@ export function Footer() {
               </li>
             </ul>
             <div className="pt-1">
-              <WhatsAppCTA label="Hablar con un asesor" variant="gold" />
+              <WhatsAppCTA label="Cotizar por WhatsApp" variant="gold" />
             </div>
           </div>
         </div>

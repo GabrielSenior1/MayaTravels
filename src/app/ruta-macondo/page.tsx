@@ -14,71 +14,86 @@ import { WhatsAppCTA } from "@/components/WhatsAppCTA";
 import { MacondoAudioPlayer } from "@/components/MacondoAudioPlayer";
 
 export const metadata: Metadata = {
-  title: "Ruta Macondo · Santa Marta, Ciénaga, Zona Bananera y Aracataca",
+  title: "Ruta Macondo · Santa Marta, Ciénaga y Pueblo Viejo, Zona Bananera (Prado Sevilla) y Aracataca",
   description:
-    "Paquete cultural y literario de Maya Travels S.A.S.: viaja desde Santa Marta hasta Aracataca pasando por Ciénaga y la Zona Bananera tras las huellas de Cien años de soledad.",
+    "Viaja con Maya Travels S.A.S. desde Santa Marta hasta Aracataca pasando por Ciénaga y Pueblo Viejo y la Zona Bananera (Prado Sevilla y Vereda Macondo en Guacamayal). Cotiza por WhatsApp.",
 };
 
 const MACONDO_FULL_GALLERY = [
   {
-    src: "/media/macondo/estacion-tren-aracataca.jpg",
-    alt: "Estación del Ferrocarril de Aracataca junto a las vías",
-    caption: "Estación del Ferrocarril · Aracataca",
+    src: "/media/macondo/templete-cienaga.jpg",
+    alt: "Templete de Ciénaga al atardecer junto al templo colonial",
+    caption: "Templete de Ciénaga · Ciénaga y Pueblo Viejo",
+  },
+  {
+    src: "/media/macondo/cienaga-logia.jpg",
+    alt: "Edificio histórico amarillo en Ciénaga, Magdalena",
+    caption: "Arquitectura republicana · Ciénaga y Pueblo Viejo",
+  },
+  {
+    src: "/media/macondo/monumento-bananeras.jpg",
+    alt: "Monumento a la Masacre de las Bananeras en Ciénaga",
+    caption: "Monumento a la Masacre de las Bananeras · Ciénaga",
   },
   {
     src: "/media/macondo/bienvenidos-macondo.jpg",
-    alt: "Cartel de Bienvenidos a Macondo, tierra de Cien Años de Soledad",
-    caption: "Bienvenidos a Macondo",
+    alt: "Letrero de Bienvenidos a Macondo en la Vereda Macondo, corregimiento de Guacamayal",
+    caption: "Vereda Macondo, Guacamayal · Zona Bananera",
   },
   {
-    src: "/media/macondo/canoa-manglar-horizontal.jpg",
-    alt: "Canoa tradicional entre los manglares de Ciénaga",
-    caption: "Navegación en canoa por el manglar",
+    src: "/media/macondo/estacion-sevilla.jpg",
+    alt: "Estación del Ferrocarril de Sevilla en Zona Bananera (Prado Sevilla)",
+    caption: "Estación del Ferrocarril de Sevilla · Zona Bananera (Prado Sevilla)",
   },
   {
     src: "/media/macondo/hacienda-sevilla-1.jpg",
     alt: "Hacienda histórica de Prado Sevilla en Zona Bananera",
-    caption: "Casonas de Prado Sevilla · Zona Bananera",
-  },
-  {
-    src: "/media/macondo/casa-amarilla-sevilla.jpg",
-    alt: "Casa amarilla con techo rojo en la Zona Bananera",
-    caption: "Arquitectura antillana de la época bananera",
+    caption: "Casonas históricas · Zona Bananera (Prado Sevilla)",
   },
   {
     src: "/media/macondo/emblema-ufo-piedra.jpg",
     alt: "Emblema en piedra de la United Fruit Company en Prado Sevilla",
-    caption: "Huella histórica de la United Fruit Company",
+    caption: "Emblema histórico UFC · Zona Bananera (Prado Sevilla)",
   },
   {
-    src: "/media/macondo/ceiba-gigante-sevilla.jpg",
-    alt: "Ceiba centenaria de raíces aéreas",
-    caption: "Ceiba centenaria en la Zona Bananera",
-  },
-  {
-    src: "/media/macondo/casa-museo-lectura.jpg",
-    alt: "Sala de lectura con mariposas amarillas en la Casa Museo Gabriel García Márquez",
-    caption: "Casa Museo Gabriel García Márquez",
+    src: "/media/macondo/estacion-aracataca.jpg",
+    alt: "Estación del Tren de Aracataca con fachada amarilla y turquesa",
+    caption: "Estación del Tren de Aracataca · Aracataca",
   },
   {
     src: "/media/macondo/casa-museo-habitacion.jpg",
-    alt: "Habitación histórica con baldosas azules y blancas",
-    caption: "Baldosas tradicionales en la Casa Museo",
+    alt: "Habitación histórica en la Casa Museo Gabriel García Márquez en Aracataca",
+    caption: "Casa Museo Gabriel García Márquez · Habitación histórica (Aracataca)",
+  },
+  {
+    src: "/media/macondo/casa-museo-comedor.jpg",
+    alt: "Comedor literario de la Casa Museo Gabriel García Márquez en Aracataca",
+    caption: "Casa Museo Gabriel García Márquez · Comedor literario (Aracataca)",
+  },
+  {
+    src: "/media/macondo/casa-museo-pescaditos.jpg",
+    alt: "Pescaditos de caramelo en la Casa Museo Gabriel García Márquez",
+    caption: "Casa Museo Gabriel García Márquez · Pescaditos de caramelo (Aracataca)",
+  },
+  {
+    src: "/media/macondo/casa-museo-guineos.jpg",
+    alt: "Racimo de guineos en la Casa Museo Gabriel García Márquez",
+    caption: "Casa Museo Gabriel García Márquez · Muestra bananera (Aracataca)",
+  },
+  {
+    src: "/media/macondo/casa-telegrafista-sala.jpg",
+    alt: "Oficina del telégrafo en la Casa del Telegrafista, donde trabajó el padre de Gabriel García Márquez",
+    caption: "Casa del Telegrafista · Donde trabajó el padre de Gabo (Aracataca)",
   },
   {
     src: "/media/macondo/casa-telegrafista-guia.jpg",
-    alt: "Guía local explicando la historia de la Casa del Telegrafista",
-    caption: "Casa del Telegrafista con guía local",
+    alt: "Guía local explicando la historia en la Casa del Telegrafista en Aracataca",
+    caption: "Casa del Telegrafista · Guianza histórica (Aracataca)",
   },
   {
     src: "/media/macondo/retrato-gabo-mariposas.jpg",
-    alt: "Óleo de Gabriel García Márquez con mariposas amarillas",
-    caption: "Mariposas amarillas y arte local en Aracataca",
-  },
-  {
-    src: "/media/macondo/gastronomia-caribe.jpg",
-    alt: "Almuerzo tradicional caribeño con arroz de coco y yuca",
-    caption: "Gastronomía caribeña del recorrido",
+    alt: "Óleo de Gabriel García Márquez con mariposas amarillas en la Casa del Telegrafista",
+    caption: "Casa del Telegrafista · Retrato de Gabo con mariposas amarillas",
   },
 ];
 
@@ -88,7 +103,7 @@ export default function RutaMacondoPage() {
   );
 
   const quoteMessage =
-    "Hola Maya Travels, quiero cotizar el paquete Ruta Macondo (Santa Marta, Ciénaga, Zona Bananera y Aracataca).";
+    "Hola Maya Travels, quiero cotizar por WhatsApp el viaje Ruta Macondo (Santa Marta, Ciénaga y Pueblo Viejo, Zona Bananera Prado Sevilla y Aracataca).";
 
   return (
     <>
@@ -99,8 +114,8 @@ export default function RutaMacondoPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-6 hero-reveal">
               <div className="inline-flex items-center gap-2 font-mono-data text-xs px-3 py-1.5 rounded-full bg-[#0B4D94] text-[#DFAC4A] border border-[#DFAC4A]/40">
-                <TrainFront className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Santa Marta → Ciénaga → Zona Bananera → Aracataca</span>
+                <TrainFront className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>Santa Marta → Ciénaga y Pueblo Viejo → Zona Bananera (Prado Sevilla) → Aracataca</span>
               </div>
 
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold tracking-[-0.025em] text-[#FAF4EA] leading-[1.08]">
@@ -111,12 +126,12 @@ export default function RutaMacondoPage() {
               </h1>
 
               <p className="text-lg text-[#FAF4EA]/85 leading-relaxed max-w-[58ch]">
-                Un viaje guiado por la geografía real que Gabriel García Márquez convirtió en mito universal. Cruzamos el corredor caribeño desde Santa Marta, navegamos manglares en Ciénaga, caminamos las casonas de la Zona Bananera y entramos a Aracataca por la antigua estación del tren.
+                Un recorrido guiado por los pueblos y corregimientos reales que inspiraron la obra de Gabriel García Márquez: salimos desde Santa Marta por Ciénaga y Pueblo Viejo, recorremos la Zona Bananera (Prado Sevilla y la Vereda Macondo en Guacamayal) y llegamos a Aracataca. Todas las cotizaciones se atienden por WhatsApp.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <WhatsAppCTA
-                  label="Cotizar Ruta Macondo"
+                  label="Cotizar por WhatsApp"
                   message={quoteMessage}
                   variant="gold"
                   className="min-h-[46px] px-6"
@@ -134,8 +149,8 @@ export default function RutaMacondoPage() {
             <div className="lg:col-span-6 grid grid-cols-12 gap-3.5 items-stretch">
               <div className="col-span-7 overflow-hidden rounded-2xl border border-[#DFAC4A]/40 bg-[#052348]">
                 <img
-                  src="/media/macondo/estacion-tren-aracataca.jpg"
-                  alt="Estación del Ferrocarril de Aracataca bajo nubes caribeñas"
+                  src="/media/macondo/templete-cienaga.jpg"
+                  alt="Templete de Ciénaga en el camino de la Ruta Macondo"
                   className="w-full h-full min-h-[280px] object-cover"
                 />
               </div>
@@ -143,14 +158,14 @@ export default function RutaMacondoPage() {
                 <div className="flex-1 overflow-hidden rounded-2xl border border-[#DFAC4A]/40 bg-[#052348]">
                   <img
                     src="/media/macondo/bienvenidos-macondo.jpg"
-                    alt="Cartel Bienvenidos a Macondo en Aracataca"
+                    alt="Letrero Bienvenidos a Macondo en la Vereda Macondo, Guacamayal"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="flex-1 overflow-hidden rounded-2xl border border-[#DFAC4A]/40 bg-[#052348]">
                   <img
-                    src="/media/macondo/pintura-tren-amarillo.jpg"
-                    alt="Pintura del tren amarillo y mariposas de Macondo"
+                    src="/media/macondo/estacion-aracataca.jpg"
+                    alt="Estación del Tren de Aracataca"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -178,7 +193,7 @@ export default function RutaMacondoPage() {
               Las cuatro paradas del viaje, paso a paso
             </h2>
             <p className="text-[#3D526B] text-base leading-relaxed">
-              Cada tramo tiene su propio ritmo: del mar y los caminos con flamboyanes hasta las bóvedas verdes de manglar, las casas de madera de la compañía bananera y el universo literario de Aracataca.
+              De Santa Marta a Ciénaga y Pueblo Viejo, pasando por Zona Bananera (Prado Sevilla y Vereda Macondo en Guacamayal) hasta Aracataca, diferenciando cada monumento, estación y museo.
             </p>
           </div>
 
@@ -247,12 +262,12 @@ export default function RutaMacondoPage() {
       {/* 4. Galería fotográfica y clips reales de la Ruta Macondo */}
       <section className="bg-[#F2E2C7] border-b border-[#DEC6A0]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 space-y-12">
-          <div className="space-y-2 max-w-2xl">
+          <div className="space-y-2 max-w-3xl">
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#072F5F]">
-              Postales reales del recorrido
+              Galería del recorrido: Ciénaga, Prado Sevilla, Casa Museo y Casa del Telegrafista
             </h2>
             <p className="text-[#3D526B]">
-              Fotografías capturadas en nuestras salidas por Ciénaga, Prado Sevilla y Aracataca. Haz clic en cualquier imagen para verla en detalle.
+              Cada fotografía especifica su lugar exacto para distinguir entre la Estación de Sevilla, la Vereda Macondo en Guacamayal, la Casa Museo Gabriel García Márquez (casa natal) y la Casa del Telegrafista (oficina del padre de Gabo) en Aracataca.
             </p>
           </div>
 
@@ -265,7 +280,7 @@ export default function RutaMacondoPage() {
                   Videos en ruta · {AGENCY.instagramHandle}
                 </h3>
                 <p className="text-sm text-[#3D526B] mt-1">
-                  Así se escucha y se vive cada parada en compañía de nuestros guías.
+                  Casa Museo, Estación del Tren de Aracataca, Casa del Telegrafista, Iglesia San José y Prado Sevilla.
                 </p>
               </div>
               <a
@@ -284,7 +299,7 @@ export default function RutaMacondoPage() {
         </div>
       </section>
 
-      {/* 5. Pilares del paquete & Cierre de cotización */}
+      {/* 5. Pilares del paquete & Cierre de cotización por WhatsApp */}
       <section className="bg-[#072F5F] text-[#FAF4EA]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -311,15 +326,15 @@ export default function RutaMacondoPage() {
 
             <div className="lg:col-span-5 rounded-2xl bg-[#052348] border border-[#DFAC4A]/40 p-6 sm:p-8 space-y-5">
               <h3 className="font-display text-2xl font-bold text-[#FAF4EA]">
-                Solicita fechas y tarifa para tu grupo
+                Cotiza y reserva directamente por WhatsApp
               </h3>
               <p className="text-sm text-[#FAF4EA]/80 leading-relaxed">
-                Atendemos viajeros individuales, parejas, familias y grupos culturales desde Santa Marta. Escríbenos con tu fecha tentativa y número de personas.
+                Todas nuestras cotizaciones, fechas disponibles y salidas desde Santa Marta se gestionan directamente por WhatsApp según el tamaño de tu grupo.
               </p>
 
               <div className="space-y-3">
                 <WhatsAppCTA
-                  label="Cotizar Ruta Macondo"
+                  label="Cotizar Ruta Macondo por WhatsApp"
                   message={quoteMessage}
                   variant="gold"
                   className="w-full"
@@ -332,7 +347,7 @@ export default function RutaMacondoPage() {
                   className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full border border-[#FAF4EA]/30 text-[#FAF4EA] hover:border-[#DFAC4A] hover:text-[#DFAC4A] text-sm font-medium transition-colors"
                 >
                   <Mail className="w-4 h-4" aria-hidden="true" />
-                  <span>Cotizar por correo ({AGENCY.email})</span>
+                  <span>Escribir a {AGENCY.email}</span>
                 </a>
                 <Link
                   href="/bitacora/ruta-macondo-santa-marta-aracataca"

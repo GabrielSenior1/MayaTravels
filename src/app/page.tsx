@@ -18,8 +18,8 @@ import { ReelViewer, type InstagramItem } from "@/components/ReelViewer";
 export default function HomePage() {
   const trips = tripsData;
   const igItems = instagramData as InstagramItem[];
-  const featuredTrip = trips.find((t) => t.slug === "puerto-carreno-orinoco-vichada") ?? trips[0];
-  const otherTrips = trips.filter((t) => t.slug !== featuredTrip.slug);
+  const featuredTrip = trips[0];
+  const otherTrips = trips.slice(1);
 
   return (
     <>
@@ -29,11 +29,11 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-6 space-y-6 hero-reveal">
               <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-[-0.025em] text-[#072F5F] leading-[1.08]">
-                Viajes con memoria viva desde Santa Marta
+                Viajes guiados desde Santa Marta por la magia del Caribe
               </h1>
 
               <p className="text-lg text-[#3D526B] leading-relaxed max-w-[60ch]">
-                Somos <strong className="font-semibold text-[#0F223A]">{AGENCY.name}</strong>, agencia de viajes caribeña. Acompañamos recorridos culturales y expediciones por Colombia —con nuestra insignia <strong className="font-semibold text-[#0F223A]">Ruta Macondo</strong> desde Santa Marta hasta Aracataca— y compartimos cada travesía en nuestra bitácora.
+                Somos <strong className="font-semibold text-[#0F223A]">{AGENCY.name}</strong>, agencia de viajes en Santa Marta. Te llevamos a vivir la <strong className="font-semibold text-[#0F223A]">Ruta Macondo</strong> desde Santa Marta hasta Aracataca —pasando por Ciénaga y Pueblo Viejo y la Zona Bananera (Prado Sevilla)— con cotización directa y personalizada por WhatsApp.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -67,14 +67,14 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <figure className="relative rounded-2xl overflow-hidden border border-[#DEC6A0] bg-[#072F5F] shadow-lg">
                 <img
-                  src="/media/macondo/canoa-manglar-horizontal.jpg"
-                  alt="Canoa de madera atravesando un túnel natural de manglares en el Caribe colombiano"
+                  src="/media/macondo/templete-cienaga.jpg"
+                  alt="Templete histórico de Ciénaga al atardecer en el recorrido de la Ruta Macondo"
                   className="w-full aspect-[4/3] object-cover"
                 />
                 <figcaption className="px-5 py-3.5 bg-[#072F5F] text-[#FAF4EA] flex flex-wrap items-center justify-between gap-2 text-sm border-t border-[#DFAC4A]/30">
-                  <span>Travesía entre manglares · Corredor Caribe hacia Macondo</span>
+                  <span>Templete de Ciénaga · Ruta Macondo</span>
                   <span className="font-mono-data text-xs text-[#DFAC4A]">
-                    Foto real de ruta
+                    Ciénaga y Pueblo Viejo
                   </span>
                 </figcaption>
               </figure>
@@ -89,21 +89,21 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-5 space-y-5">
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#FAF4EA] leading-tight">
-                Paquete insignia: la Ruta Macondo
+                Nuestro recorrido estrella: la Ruta Macondo
               </h2>
               <p className="text-[#FAF4EA]/85 text-base leading-relaxed">
-                Un viaje de inmersión literaria, arquitectónica y natural inspirado en <em>Cien años de soledad</em>. Salimos desde Santa Marta atravesando Ciénaga y la Zona Bananera hasta llegar a Aracataca.
+                Un viaje cultural e histórico inspirado en <em>Cien años de soledad</em>. Salimos desde Santa Marta atravesando Ciénaga y Pueblo Viejo y la Zona Bananera (Prado Sevilla y la Vereda Macondo en Guacamayal) hasta llegar a Aracataca.
               </p>
 
               <div className="grid grid-cols-2 gap-3 pt-1">
                 <img
-                  src="/media/macondo/estacion-tren-aracataca.jpg"
-                  alt="Estación del Ferrocarril de Aracataca"
+                  src="/media/macondo/estacion-aracataca.jpg"
+                  alt="Estación del Tren de Aracataca"
                   className="w-full aspect-[4/3] object-cover rounded-xl border border-[#DFAC4A]/35"
                 />
                 <img
                   src="/media/macondo/bienvenidos-macondo.jpg"
-                  alt="Letrero de Bienvenidos a Macondo en Aracataca"
+                  alt="Letrero de Bienvenidos a Macondo en la Vereda Macondo, Guacamayal"
                   className="w-full aspect-[4/3] object-cover rounded-xl border border-[#DFAC4A]/35"
                 />
               </div>
@@ -113,7 +113,7 @@ export default function HomePage() {
                   href="/ruta-macondo"
                   className="inline-flex items-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-[#DFAC4A] text-[#072F5F] hover:bg-[#C68B2C] font-semibold text-[15px] transition-colors"
                 >
-                  <span>Abrir mapa e itinerario completo</span>
+                  <span>Explorar itinerario completo</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
@@ -171,10 +171,10 @@ export default function HomePage() {
 
             <div className="md:col-span-7 space-y-5">
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#072F5F] leading-tight">
-                Una agencia nacida para contar cada territorio
+                {AGENCY.name} · Tu agencia de viajes en Santa Marta
               </h2>
               <p className="text-[16px] text-[#0F223A] leading-relaxed max-w-[62ch]">
-                En <strong>{AGENCY.name}</strong> organizamos viajes cercanos, seguros y bien documentados. No vendemos catálogos impersonales: recorremos personalmente los caminos del Magdalena, la Zona Bananera, Aracataca y rincones remotos como el Orinoco en Vichada para ofrecer rutas reales junto a guías locales y comunidades anfitrionas.
+                Somos una agencia formalmente constituida en Santa Marta con Registro Nacional de Turismo vigente. Acompañamos a viajeros, parejas, familias y grupos con salidas guiadas locales y atención directa por WhatsApp para cotizar fechas y planes a la medida.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-[#DEC6A0]">
@@ -213,10 +213,10 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#DEC6A0] pb-6">
             <div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#072F5F] leading-tight">
-                Bitácora de viajes y relatos recientes
+                Bitácora de viajes y salidas recientes
               </h2>
               <p className="text-[#3D526B] mt-2 max-w-[60ch]">
-                Crónicas de los destinos que ya hemos recorrido, junto a nuestras publicaciones en Instagram{" "}
+                Crónicas reales de nuestros recorridos junto a los videos y postales que compartimos en Instagram{" "}
                 <a
                   href={AGENCY.instagramUrl}
                   target="_blank"

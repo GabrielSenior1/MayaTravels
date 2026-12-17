@@ -1,145 +1,117 @@
 [
   {
     "slug": "ruta-macondo-santa-marta-aracataca",
-    "title": "Ruta Macondo: de Santa Marta a Aracataca tras las huellas de Cien años de soledad",
+    "title": "Ruta Macondo: de Santa Marta a Aracataca por Ciénaga, Pueblo Viejo y Zona Bananera",
     "category": "Ruta Macondo",
     "dateLabel": "Crónica destacada · Magdalena",
-    "location": "Santa Marta · Ciénaga · Zona Bananera · Aracataca",
+    "location": "Santa Marta · Ciénaga y Pueblo Viejo · Zona Bananera (Prado Sevilla) · Aracataca",
     "readTime": "5 min de lectura",
-    "coverImage": "/media/macondo/estacion-tren-aracataca.jpg",
-    "coverAlt": "Estación del Ferrocarril de Aracataca junto a las vías del tren",
-    "excerpt": "Un recorrido terrestre y cultural por las estaciones reales del universo garciamarquiano: manglares en Ciénaga, casonas de Prado Sevilla y la memoria viva de Aracataca.",
+    "coverImage": "/media/macondo/templete-cienaga.jpg",
+    "coverAlt": "Templete neoclásico de Ciénaga en el recorrido de la Ruta Macondo",
+    "excerpt": "Un recorrido terrestre y cultural por las estaciones reales del universo garciamarquiano: Ciénaga y Pueblo Viejo, Prado Sevilla y la Vereda Macondo en Guacamayal, hasta llegar a Aracataca.",
     "featuredPackageHref": "/ruta-macondo",
     "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
     "highlights": [
-      "Estación del Ferrocarril y cruce férreo de Aracataca",
-      "Casa Museo Gabriel García Márquez y Casa del Telegrafista",
-      "Prado Sevilla, cultivos de banano y emblema histórico UFC",
-      "Travesía en canoa por manglares y arquitectura de Ciénaga"
+      "Templete de Ciénaga, Pueblo Viejo y Monumento a la Masacre de las Bananeras",
+      "Zona Bananera (Prado Sevilla), Estación de Sevilla y Vereda Macondo en Guacamayal",
+      "Casa Museo Gabriel García Márquez (casa natal) en Aracataca",
+      "Casa del Telegrafista (donde trabajó el padre de Gabo), Estación del Tren de Aracataca e Iglesia San José"
     ],
     "sections": [
       {
-        "heading": "El camino que une al mar con las letras",
-        "body": "Salir de Santa Marta hacia el sur del Magdalena es cambiar el azul abierto de la bahía por carreteras bordeadas de flamboyanes y plantaciones de banano. En pocas horas, el paisaje explica por sí solo el tono cálido, exuberante y nostálgico de Cien años de soledad."
+        "heading": "Ciénaga y Pueblo Viejo: historia en pie",
+        "body": "Saliendo desde Santa Marta, nuestra primera parada histórica conecta Ciénaga y Pueblo Viejo. Allí conocemos el Templete de Ciénaga, la arquitectura republicana del centro y el Monumento a la Masacre de las Bananeras, clave para entender la historia real que inspiró los pasajes más intensos de Cien años de soledad."
       },
       {
-        "heading": "Ciénaga y la Zona Bananera: memoria viva en pie",
-        "body": "Antes de llegar a Aracataca, Ciénaga revela sus portales republicanos y la calma de sus manglares navegados en canoa. Más adelante, en Prado Sevilla (Zona Bananera), las casonas de madera pintadas de amarillo y blanco, los prados amplios y la ceiba centenaria conservan el testimonio tangible de la era bananera."
+        "heading": "Zona Bananera (Prado Sevilla) y Vereda Macondo en Guacamayal",
+        "body": "Al entrar en la Zona Bananera (Prado Sevilla), las casonas amarillas y blancas de la antigua compañía bananera, la Estación del Ferrocarril de Sevilla, el emblema en piedra de la UFC y las ceibas centenarias conviven con la Vereda Macondo, en el corregimiento de Guacamayal, donde el letrero 'Bienvenidos a Macondo' recuerda el origen del nombre inmortalizado por Gabo."
       },
       {
-        "heading": "Aracataca, donde Macondo tiene dirección exacta",
-        "body": "Cruzar la vía férrea frente a la estación es entrar en Aracataca. Allí nuestros viajeros recorren la Casa Museo Gabriel García Márquez, leen fragmentos en sus paredes entre pisos de baldosas azules, escuchan anécdotas en la Casa del Telegrafista y comparten con pintores y artesanos que mantienen vivas las mariposas amarillas."
+        "heading": "Aracataca: Casa Museo Gabo y Casa del Telegrafista",
+        "body": "En Aracataca cruzamos el puente férreo sobre el río y visitamos la Estación del Tren de Aracataca. El recorrido diferencia dos paradas imperdibles: la Casa Museo Gabriel García Márquez (casa donde nació el Nobel, con su comedor, habitaciones y pescaditos) y la Casa del Telegrafista (donde trabajó su padre, con telégrafo y pinturas del tren amarillo), cerrando con la Iglesia San José, artesanos locales y gastronomía tradicional como el carnero guisado."
       }
     ],
     "gallery": [
       {
-        "src": "/media/macondo/canoa-manglar-horizontal.jpg",
-        "alt": "Canoa navegando por el manglar en el Caribe",
-        "caption": "Travesía tranquila por los canales de manglar"
+        "src": "/media/macondo/templete-cienaga.jpg",
+        "alt": "Templete de Ciénaga al atardecer",
+        "caption": "Templete de Ciénaga · Ciénaga y Pueblo Viejo"
+      },
+      {
+        "src": "/media/macondo/bienvenidos-macondo.jpg",
+        "alt": "Letrero de Bienvenidos a Macondo en la Vereda Macondo, Guacamayal",
+        "caption": "Vereda Macondo en Guacamayal · Zona Bananera"
+      },
+      {
+        "src": "/media/macondo/estacion-sevilla.jpg",
+        "alt": "Estación del Ferrocarril de Sevilla en Prado Sevilla",
+        "caption": "Estación del Ferrocarril de Sevilla · Zona Bananera (Prado Sevilla)"
+      },
+      {
+        "src": "/media/macondo/estacion-aracataca.jpg",
+        "alt": "Estación del Tren de Aracataca",
+        "caption": "Estación del Tren de Aracataca"
+      },
+      {
+        "src": "/media/macondo/casa-museo-habitacion.jpg",
+        "alt": "Habitación en la Casa Museo Gabriel García Márquez",
+        "caption": "Casa Museo Gabriel García Márquez · Aracataca"
+      },
+      {
+        "src": "/media/macondo/casa-telegrafista-sala.jpg",
+        "alt": "Interior de la Casa del Telegrafista donde trabajó el padre de Gabo",
+        "caption": "Casa del Telegrafista (donde trabajó el padre de Gabo) · Aracataca"
+      }
+    ]
+  },
+  {
+    "slug": "zona-bananera-prado-sevilla-guacamayal",
+    "title": "Zona Bananera (Prado Sevilla) y la Vereda Macondo en Guacamayal",
+    "category": "Zona Bananera",
+    "dateLabel": "Bitácora de ruta · Magdalena",
+    "location": "Prado Sevilla y Guacamayal, Zona Bananera",
+    "readTime": "3 min de lectura",
+    "coverImage": "/media/macondo/hacienda-sevilla-1.jpg",
+    "coverAlt": "Hacienda histórica rodeada de jardines en Prado Sevilla, Zona Bananera",
+    "excerpt": "Un paseo por las casonas históricas de Prado Sevilla, la Estación de Sevilla, las ceibas gigantes y el letrero de la Vereda Macondo en Guacamayal.",
+    "featuredPackageHref": "/ruta-macondo",
+    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
+    "highlights": [
+      "Casonas y prados históricos de Prado Sevilla",
+      "Estación del Ferrocarril de Sevilla y vías del tren",
+      "Cartel de Bienvenidos a Macondo en la Vereda Macondo, Guacamayal",
+      "Emblema en piedra de la United Fruit Company y ceiba centenaria"
+    ],
+    "sections": [
+      {
+        "heading": "Arquitectura y huellas de Prado Sevilla",
+        "body": "En Zona Bananera (Prado Sevilla) permanecen en pie las antiguas casas de madera y techos rojos rodeadas de prados y palmas reales, junto a la Estación del Ferrocarril de Sevilla y el emblema en piedra de la antigua compañía bananera."
+      },
+      {
+        "heading": "Vereda Macondo en el corregimiento de Guacamayal",
+        "body": "Muy cerca, en el corregimiento de Guacamayal, se encuentra la Vereda Macondo, cuyo letrero 'Bienvenidos a Macondo' recuerda el topónimo real de la finca y el territorio bananero que Gabriel García Márquez inmortalizó en su obra."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/media/macondo/estacion-sevilla.jpg",
+        "alt": "Estación del Ferrocarril de Sevilla",
+        "caption": "Estación del Ferrocarril de Sevilla · Prado Sevilla"
       },
       {
         "src": "/media/macondo/casa-amarilla-sevilla.jpg",
         "alt": "Casa histórica amarilla en Prado Sevilla",
-        "caption": "Casonas históricas de Prado Sevilla, Zona Bananera"
+        "caption": "Casa histórica en Zona Bananera (Prado Sevilla)"
       },
       {
-        "src": "/media/macondo/casa-museo-lectura.jpg",
-        "alt": "Interior de la Casa Museo Gabriel García Márquez",
-        "caption": "Sala de lectura y mariposas amarillas en Aracataca"
+        "src": "/media/macondo/bienvenidos-macondo.jpg",
+        "alt": "Letrero Bienvenidos a Macondo en Vereda Macondo, Guacamayal",
+        "caption": "Vereda Macondo en Guacamayal · Zona Bananera"
       },
       {
-        "src": "/media/macondo/retrato-gabo-mariposas.jpg",
-        "alt": "Óleo de Gabriel García Márquez con mariposas amarillas",
-        "caption": "Arte local inspirado en Gabriel García Márquez"
-      }
-    ]
-  },
-  {
-    "slug": "puerto-carreno-orinoco-vichada",
-    "title": "Puerto Carreño, Vichada: atardeceres de fuego sobre el Orinoco",
-    "category": "Llanos y Orinoco",
-    "dateLabel": "Bitácora de expedición · Vichada",
-    "location": "Puerto Carreño, Vichada, Colombia",
-    "readTime": "4 min de lectura",
-    "coverImage": "/media/blog/puerto-carreno-atardecer.jpg",
-    "coverAlt": "Atardecer naranja intenso reflejado sobre las rocas y aguas del río Orinoco",
-    "excerpt": "Lanchas en el puerto fluvial, guacamayas sobre el horizonte llanero, miradores de piedra ancestral y gastronomía tradicional frente al encuentro de los grandes ríos.",
-    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
-    "highlights": [
-      "Atardeceres dorados sobre las lajas del río Orinoco",
-      "Avistamiento de guacamayas y paisajes del Escudo Guayanés",
-      "Puerto fluvial de Puerto Carreño y navegación en lanchas",
-      "Gastronomía llanera y cultura del arpa al pie del río"
-    ],
-    "sections": [
-      {
-        "heading": "Donde los grandes ríos se encuentran",
-        "body": "Más allá del Caribe, Maya Travels también acompaña expediciones hacia la frontera oriental de Colombia. En Puerto Carreño, capital del Vichada, el horizonte se ensancha sobre las aguas del Orinoco y el Meta, rodeado de afloramientos rocosos milenarios."
-      },
-      {
-        "heading": "Fauna, sabana y sabor llanero",
-        "body": "Cada jornada mezcla recorridos fluviales en lancha desde el muelle local, ascensos a cerros con vista panorámica sobre la selva de galería, encuentros con guacamayas rojas al caer la tarde y mesas compartidas con música de arpa y asado tradicional."
-      }
-    ],
-    "gallery": [
-      {
-        "src": "/media/blog/puerto-carreno-letrero.jpg",
-        "alt": "Letrero colorido de Puerto Carreño rodeado de árboles",
-        "caption": "Bienvenida en el corazón de Puerto Carreño"
-      },
-      {
-        "src": "/media/blog/puerto-carreno-guacamaya.jpg",
-        "alt": "Guacamaya roja posada al atardecer frente al río Orinoco",
-        "caption": "Guacamaya frente al cielo dorado del Orinoco"
-      },
-      {
-        "src": "/media/blog/puerto-carreno-lanchas.jpg",
-        "alt": "Lanchas de madera atracadas en el puerto de Puerto Carreño",
-        "caption": "Puerto fluvial hacia los raudales y ríos del Vichada"
-      },
-      {
-        "src": "/media/blog/puerto-carreno-gastronomia.jpg",
-        "alt": "Viajera disfrutando gastronomía llanera junto al río y monumento del arpa",
-        "caption": "Sabores llaneros frente al río"
-      }
-    ]
-  },
-  {
-    "slug": "manglares-y-cienagas-del-magdalena",
-    "title": "Silencio de remos: navegación entre manglares y ciénagas del Caribe",
-    "category": "Caribe Natural",
-    "dateLabel": "Bitácora natural · Magdalena",
-    "location": "Ciénaga y corredor de manglares, Magdalena",
-    "readTime": "3 min de lectura",
-    "coverImage": "/media/macondo/canoa-manglar-vertical.jpg",
-    "coverAlt": "Canoa avanzando por un túnel natural de manglares en el Magdalena",
-    "excerpt": "Una pausa sobre el agua tranquila: bosques de mangle que forman bóvedas verdes antes de abrirse al horizonte luminoso de la ciénaga.",
-    "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
-    "highlights": [
-      "Navegación en canoa tradicional por túneles de manglar",
-      "Observación pausada de aves y ecosistemas estuarinos",
-      "Conexión directa con el itinerario de la Ruta Macondo"
-    ],
-    "sections": [
-      {
-        "heading": "Entrar en la bóveda verde",
-        "body": "El ruido de la carretera desaparece en cuanto la canoa entra entre las raíces del mangle. Durante varios minutos el único sonido es el golpe suave del remo sobre el agua oscura y el viento cruzando las copas."
-      },
-      {
-        "heading": "El espejo de agua al final del túnel",
-        "body": "De pronto, la vegetación se abre de par en par hacia el cielo y la laguna. Es uno de los contrastes favoritos de quienes viajan con Maya Travels entre Santa Marta, Ciénaga y Aracataca."
-      }
-    ],
-    "gallery": [
-      {
-        "src": "/media/macondo/canoa-manglar-horizontal.jpg",
-        "alt": "Salida del túnel de manglar hacia el espejo de agua",
-        "caption": "Apertura del canal hacia la ciénaga abierta"
-      },
-      {
-        "src": "/media/macondo/puente-ferreo.jpg",
-        "alt": "Puente férreo sobre el río rodeado de vegetación",
-        "caption": "Antiguo puente férreo sobre las aguas del corredor"
+        "src": "/media/macondo/emblema-ufo-piedra.jpg",
+        "alt": "Emblema UFC en piedra en Prado Sevilla",
+        "caption": "Emblema histórico UFC en Prado Sevilla"
       }
     ]
   }

@@ -109,8 +109,8 @@ export default async function TripDetailPage({
 
               <div className="pt-2 space-y-2.5">
                 <WhatsAppCTA
-                  label="Cotizar este destino"
-                  message={`Hola Maya Travels, me interesa información sobre el viaje: ${trip.title}`}
+                  label="Cotizar este destino por WhatsApp"
+                  message={`Hola Maya Travels, me interesa cotizar por WhatsApp el viaje: ${trip.title}`}
                   variant="cobalt"
                   className="w-full"
                 />
@@ -121,7 +121,7 @@ export default async function TripDetailPage({
                     className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-full bg-[#DFAC4A] text-[#072F5F] hover:bg-[#C68B2C] font-semibold text-sm transition-colors"
                   >
                     <TrainFront className="w-4 h-4" aria-hidden="true" />
-                    <span>Ir al paquete Ruta Macondo</span>
+                    <span>Explorar Ruta Macondo</span>
                   </Link>
                 )}
 

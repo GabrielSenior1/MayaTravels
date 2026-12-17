@@ -60,9 +60,9 @@ export function Navbar() {
             className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full text-[14px] font-medium text-[#072F5F] bg-[#F2E2C7] hover:bg-[#DFAC4A]/40 border border-[#DEC6A0] transition-colors"
           >
             <Compass className="w-4 h-4 text-[#0B4D94]" aria-hidden="true" />
-            <span>Ver paquete</span>
+            <span>Ruta Macondo</span>
           </Link>
-          <WhatsAppCTA label="Cotizar" variant="cobalt" className="text-[14px] px-4" />
+          <WhatsAppCTA label="Cotizar por WhatsApp" variant="cobalt" className="text-[14px] px-4" />
         </div>
 
         {/* Mobile menu trigger */}
@@ -103,7 +103,7 @@ export function Navbar() {
             })}
           </nav>
           <div className="pt-2 flex flex-col gap-2.5">
-            <WhatsAppCTA label="Cotizar viaje" variant="cobalt" className="w-full" />
+            <WhatsAppCTA label="Cotizar por WhatsApp" variant="cobalt" className="w-full" />
           </div>
         </div>
       )}
