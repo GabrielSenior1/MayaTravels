@@ -10,7 +10,7 @@ import { WhatsAppCTA } from "@/components/WhatsAppCTA";
 export const metadata: Metadata = {
   title: "Bitácora de Viajes e Instagram",
   description:
-    "Diario de viajes de Maya Travels S.A.S.: Ruta Macondo, Ciénaga y Pueblo Viejo, Zona Bananera (Prado Sevilla) y momentos reales en @mayatravels4.",
+    "Diario de viajes de Maya Travels S.A.S.: Ruta Macondo, Ciénaga, Zona Bananera (Prado Sevilla) y momentos reales en @mayatravels4.",
 };
 
 export default function BitacoraPage() {
@@ -67,7 +67,7 @@ export default function BitacoraPage() {
                 <Instagram className="w-4 h-4 text-[#DFAC4A]" aria-hidden="true" />
                 <span>Abrir Instagram</span>
               </a>
-              <WhatsAppCTA label="Cotizar próxima salida por WhatsApp" variant="gold" />
+              <WhatsAppCTA label="Cotizar" variant="gold" />
             </div>
           </div>
 

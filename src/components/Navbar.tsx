@@ -62,7 +62,7 @@ export function Navbar() {
             <Compass className="w-4 h-4 text-[#0B4D94]" aria-hidden="true" />
             <span>Ruta Macondo</span>
           </Link>
-          <WhatsAppCTA label="Cotizar por WhatsApp" variant="cobalt" className="text-[14px] px-4" />
+          <WhatsAppCTA label="Cotizar" variant="cobalt" className="text-[14px] px-4" />
         </div>
 
         {/* Mobile menu trigger */}
@@ -103,7 +103,7 @@ export function Navbar() {
             })}
           </nav>
           <div className="pt-2 flex flex-col gap-2.5">
-            <WhatsAppCTA label="Cotizar por WhatsApp" variant="cobalt" className="w-full" />
+            <WhatsAppCTA label="Cotizar" variant="cobalt" className="w-full" />
           </div>
         </div>
       )}

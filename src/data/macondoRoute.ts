@@ -51,20 +51,20 @@ export const MACONDO_ROUTE_STOPS: RouteStop[] = [
     ],
   },
   {
-    id: "cienaga-pueblo-viejo",
+    id: "cienaga",
     km: "KM 35",
     order: 2,
-    name: "Ciénaga y Pueblo Viejo",
+    name: "Ciénaga",
     region: "Historia republicana y memoria bananera",
     headline: "El Templete, la arquitectura histórica y el Monumento a la Masacre de las Bananeras",
     summary:
-      "En nuestro paso por Ciénaga y Pueblo Viejo visitamos el emblemático Templete de Ciénaga, casonas republicanas como la histórica Logia Unión Fraternal, la iglesia tradicional y el Monumento a la Masacre de las Bananeras, conectando los hechos reales del Magdalena Grande con los pasajes de Cien años de soledad.",
+      "En nuestro paso por Ciénaga visitamos el emblemático Templete de Ciénaga, casonas republicanas como la histórica Logia Unión Fraternal, la iglesia tradicional y el Monumento a la Masacre de las Bananeras, conectando los hechos reales del Magdalena Grande con los pasajes de Cien años de soledad.",
     literaryEcho:
-      "Ciénaga y Pueblo Viejo conservan la memoria histórica de la bonanza bananera y las calles que inspiraron la historia del Caribe colombiano.",
+      "Ciénaga conserva la memoria histórica de la bonanza bananera y las calles que inspiraron la historia del Caribe colombiano.",
     highlights: [
       "Templete de Ciénaga y centro histórico republicano",
       "Monumento a la Masacre de las Bananeras",
-      "Recorrido cultural por Ciénaga y Pueblo Viejo",
+      "Recorrido cultural por el centro histórico de Ciénaga",
     ],
     heroPhoto: "/media/macondo/templete-cienaga.jpg",
     heroAlt: "Templete neoclásico de Ciénaga al atardecer junto al templo colonial",
@@ -72,7 +72,7 @@ export const MACONDO_ROUTE_STOPS: RouteStop[] = [
       {
         src: "/media/macondo/templete-cienaga.jpg",
         alt: "Templete de Ciénaga al atardecer",
-        caption: "Templete de Ciénaga (Ciénaga y Pueblo Viejo)",
+        caption: "Templete de Ciénaga",
       },
       {
         src: "/media/macondo/cienaga-logia.jpg",
@@ -201,7 +201,7 @@ export const MACONDO_ROUTE_STOPS: RouteStop[] = [
 export const MACONDO_EXPERIENCE_PILLARS = [
   {
     title: "Ruta completa desde Santa Marta",
-    detail: "Recorrido guiado pasando por Ciénaga y Pueblo Viejo, Zona Bananera (Prado Sevilla y Vereda Macondo en Guacamayal) hasta Aracataca.",
+    detail: "Recorrido guiado pasando por Ciénaga, Zona Bananera (Prado Sevilla y Vereda Macondo en Guacamayal) hasta Aracataca.",
   },
   {
     title: "Guianza cultural y literaria",

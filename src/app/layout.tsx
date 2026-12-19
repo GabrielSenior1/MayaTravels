@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     "Santa Marta",
     "Aracataca",
     "Ciénaga",
-    "Pueblo Viejo",
     "Zona Bananera",
     "Prado Sevilla",
     "Vereda Macondo",

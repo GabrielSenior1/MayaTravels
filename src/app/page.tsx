@@ -3,12 +3,12 @@ import {
   ArrowRight,
   Compass,
   Instagram,
-  Mail,
   MapPin,
+  MessageCircle,
   ShieldCheck,
   TrainFront,
 } from "lucide-react";
-import { AGENCY, buildMailtoHref } from "@/data/agency";
+import { AGENCY, buildWhatsAppHref } from "@/data/agency";
 import { MACONDO_ROUTE_STOPS } from "@/data/macondoRoute";
 import tripsData from "@/data/trips.json";
 import instagramData from "@/data/instagram.json";
@@ -33,7 +33,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-lg text-[#3D526B] leading-relaxed max-w-[60ch]">
-                Somos <strong className="font-semibold text-[#0F223A]">{AGENCY.name}</strong>, agencia de viajes en Santa Marta. Te llevamos a vivir la <strong className="font-semibold text-[#0F223A]">Ruta Macondo</strong> desde Santa Marta hasta Aracataca —pasando por Ciénaga y Pueblo Viejo y la Zona Bananera (Prado Sevilla)— con cotización directa y personalizada por WhatsApp.
+                Somos <strong className="font-semibold text-[#0F223A]">{AGENCY.name}</strong>, agencia de viajes en Santa Marta. Te llevamos a vivir la <strong className="font-semibold text-[#0F223A]">Ruta Macondo</strong> desde Santa Marta hasta Aracataca —pasando por Ciénaga y la Zona Bananera (Prado Sevilla)— con atención directa y personalizada por WhatsApp.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -46,7 +46,7 @@ export default function HomePage() {
                 </Link>
 
                 <WhatsAppCTA
-                  label="Cotizar por WhatsApp"
+                  label="Cotizar"
                   variant="cobalt"
                   className="min-h-[46px] px-6"
                 />
@@ -74,7 +74,7 @@ export default function HomePage() {
                 <figcaption className="px-5 py-3.5 bg-[#072F5F] text-[#FAF4EA] flex flex-wrap items-center justify-between gap-2 text-sm border-t border-[#DFAC4A]/30">
                   <span>Templete de Ciénaga · Ruta Macondo</span>
                   <span className="font-mono-data text-xs text-[#DFAC4A]">
-                    Ciénaga y Pueblo Viejo
+                    Ciénaga, Magdalena
                   </span>
                 </figcaption>
               </figure>
@@ -92,7 +92,7 @@ export default function HomePage() {
                 Nuestro recorrido estrella: la Ruta Macondo
               </h2>
               <p className="text-[#FAF4EA]/85 text-base leading-relaxed">
-                Un viaje cultural e histórico inspirado en <em>Cien años de soledad</em>. Salimos desde Santa Marta atravesando Ciénaga y Pueblo Viejo y la Zona Bananera (Prado Sevilla y la Vereda Macondo en Guacamayal) hasta llegar a Aracataca.
+                Un viaje cultural e histórico inspirado en <em>Cien años de soledad</em>. Salimos desde Santa Marta atravesando Ciénaga y la Zona Bananera (Prado Sevilla y la Vereda Macondo en Guacamayal) hasta llegar a Aracataca.
               </p>
 
               <div className="grid grid-cols-2 gap-3 pt-1">
@@ -190,16 +190,26 @@ export default function HomePage() {
                   <p className="font-mono-data text-xs text-[#7D500A]">
                     Contacto directo
                   </p>
-                  <a
-                    href={buildMailtoHref(
-                      "Información de viajes — Maya Travels",
-                      AGENCY.defaultWhatsappMessage
-                    )}
-                    className="inline-flex items-center gap-1.5 text-[15px] font-medium text-[#0B4D94] editorial-link mt-1"
-                  >
-                    <Mail className="w-4 h-4" aria-hidden="true" />
-                    <span>{AGENCY.email}</span>
-                  </a>
+                  <div className="flex flex-col gap-1.5 mt-1">
+                    <a
+                      href={buildWhatsAppHref()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-[15px] font-medium text-[#0B4D94] editorial-link w-fit"
+                    >
+                      <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                      <span>WhatsApp {AGENCY.whatsappDisplay}</span>
+                    </a>
+                    <a
+                      href={AGENCY.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-[15px] font-medium text-[#0B4D94] editorial-link w-fit"
+                    >
+                      <Instagram className="w-4 h-4" aria-hidden="true" />
+                      <span>Instagram {AGENCY.instagramHandle}</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

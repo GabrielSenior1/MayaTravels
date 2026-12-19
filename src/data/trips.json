@@ -1,26 +1,26 @@
 [
   {
     "slug": "ruta-macondo-santa-marta-aracataca",
-    "title": "Ruta Macondo: de Santa Marta a Aracataca por Ciénaga, Pueblo Viejo y Zona Bananera",
+    "title": "Ruta Macondo: de Santa Marta a Aracataca por Ciénaga y Zona Bananera",
     "category": "Ruta Macondo",
     "dateLabel": "Crónica destacada · Magdalena",
-    "location": "Santa Marta · Ciénaga y Pueblo Viejo · Zona Bananera (Prado Sevilla) · Aracataca",
+    "location": "Santa Marta · Ciénaga · Zona Bananera (Prado Sevilla) · Aracataca",
     "readTime": "5 min de lectura",
     "coverImage": "/media/macondo/templete-cienaga.jpg",
     "coverAlt": "Templete neoclásico de Ciénaga en el recorrido de la Ruta Macondo",
-    "excerpt": "Un recorrido terrestre y cultural por las estaciones reales del universo garciamarquiano: Ciénaga y Pueblo Viejo, Prado Sevilla y la Vereda Macondo en Guacamayal, hasta llegar a Aracataca.",
+    "excerpt": "Un recorrido terrestre y cultural por las estaciones reales del universo garciamarquiano: Ciénaga, Prado Sevilla y la Vereda Macondo en Guacamayal, hasta llegar a Aracataca.",
     "featuredPackageHref": "/ruta-macondo",
     "instagramUrl": "https://www.instagram.com/mayatravels4?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==",
     "highlights": [
-      "Templete de Ciénaga, Pueblo Viejo y Monumento a la Masacre de las Bananeras",
+      "Templete de Ciénaga y Monumento a la Masacre de las Bananeras",
       "Zona Bananera (Prado Sevilla), Estación de Sevilla y Vereda Macondo en Guacamayal",
       "Casa Museo Gabriel García Márquez (casa natal) en Aracataca",
       "Casa del Telegrafista (donde trabajó el padre de Gabo), Estación del Tren de Aracataca e Iglesia San José"
     ],
     "sections": [
       {
-        "heading": "Ciénaga y Pueblo Viejo: historia en pie",
-        "body": "Saliendo desde Santa Marta, nuestra primera parada histórica conecta Ciénaga y Pueblo Viejo. Allí conocemos el Templete de Ciénaga, la arquitectura republicana del centro y el Monumento a la Masacre de las Bananeras, clave para entender la historia real que inspiró los pasajes más intensos de Cien años de soledad."
+        "heading": "Ciénaga: historia en pie",
+        "body": "Saliendo desde Santa Marta, nuestra primera parada histórica es Ciénaga. Allí conocemos el Templete de Ciénaga, la arquitectura republicana del centro y el Monumento a la Masacre de las Bananeras, clave para entender la historia real que inspiró los pasajes más intensos de Cien años de soledad."
       },
       {
         "heading": "Zona Bananera (Prado Sevilla) y Vereda Macondo en Guacamayal",
@@ -35,7 +35,7 @@
       {
         "src": "/media/macondo/templete-cienaga.jpg",
         "alt": "Templete de Ciénaga al atardecer",
-        "caption": "Templete de Ciénaga · Ciénaga y Pueblo Viejo"
+        "caption": "Templete de Ciénaga"
       },
       {
         "src": "/media/macondo/bienvenidos-macondo.jpg",

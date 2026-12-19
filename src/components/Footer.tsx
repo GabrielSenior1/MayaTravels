@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Instagram, Mail, MapPin, ShieldCheck } from "lucide-react";
-import { AGENCY, buildMailtoHref } from "@/data/agency";
+import { Instagram, MapPin, MessageCircle, ShieldCheck } from "lucide-react";
+import { AGENCY, buildWhatsAppHref } from "@/data/agency";
 import { WhatsAppCTA } from "./WhatsAppCTA";
 
 export function Footer() {
@@ -67,11 +67,13 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={buildMailtoHref("Consulta desde la web — Maya Travels", AGENCY.defaultWhatsappMessage)}
+                  href={buildWhatsAppHref()}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2.5 hover:text-[#DFAC4A] transition-colors"
                 >
-                  <Mail className="w-4 h-4 text-[#DFAC4A] shrink-0" aria-hidden="true" />
-                  <span>{AGENCY.email}</span>
+                  <MessageCircle className="w-4 h-4 text-[#DFAC4A] shrink-0" aria-hidden="true" />
+                  <span>WhatsApp {AGENCY.whatsappDisplay}</span>
                 </a>
               </li>
               <li>
@@ -87,7 +89,7 @@ export function Footer() {
               </li>
             </ul>
             <div className="pt-1">
-              <WhatsAppCTA label="Cotizar por WhatsApp" variant="gold" />
+              <WhatsAppCTA label="Cotizar" variant="gold" />
             </div>
           </div>
         </div>

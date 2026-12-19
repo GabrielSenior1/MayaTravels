@@ -109,8 +109,8 @@ export default async function TripDetailPage({
 
               <div className="pt-2 space-y-2.5">
                 <WhatsAppCTA
-                  label="Cotizar este destino por WhatsApp"
-                  message={`Hola Maya Travels, me interesa cotizar por WhatsApp el viaje: ${trip.title}`}
+                  label="Cotizar"
+                  message={`Hola Maya Travels, me interesa cotizar el viaje: ${trip.title}`}
                   variant="cobalt"
                   className="w-full"
                 />
